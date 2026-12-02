@@ -11,7 +11,7 @@
 
 **Backend & Web Development**
 
-I build backend applications using **Rust with Axum** and **Python with Django**, working with APIs, routing, databases, authentication, and server-side logic. I enjoy both the high-level productivity of Django and the performance and control that Rust and Axum provide.
+I build backend applications using **Rust with Axum** and **Python with Django and FastAPI**, working with APIs, routing, databases, authentication, and server-side logic. I enjoy both the high-level productivity of Django and the performance and control that Rust and Axum provide.
 
 **Python & Machine Learning**
 
